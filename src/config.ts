@@ -80,6 +80,28 @@ export const siteConfig = {
       skills: ["Python", "PostgreSQL", "AWS Bedrock"],
     },
     {
+      name: "AskEasy – In Class Live QA Tool",
+      description:
+        "Architected a real-time UofT Q&A platform, securing a rollout across two CS lectures targeting 500+ students. Integrated UofT SAML authentication for 15K+ possible students, enabling automatic account creation. Streamed live events WebSockets in 50+ student rooms with average latency of 40ms during load test.",
+      skills: [
+        "Next.js",
+        "Typescript",
+        "React",
+        "PostgreSQL",
+        "Prisma",
+        "Docker",
+      ],
+      github: "https://github.com/gdgutm/ask_easy",
+      video: "https://github.com/user-attachments/assets/00b9afc0-10c0-4039-a3a9-907df75e1eed",
+    },
+    {
+      name: "Mysh – Linux Shell",
+      description:
+        "Built a C/POSIX Unix shell with pipelines, signal handling, and background-process management. Implemented seven built-ins: echo, ls, cd, cat, wc, ps, and kill, mirroring core Unix workflows. Added TCP client/server commands supporting 50+ concurrent clients across five milestones covering files, pipelines, signals, and networking.",
+      skills: ["C", "Systems Programming", "POSIX"],
+      image: "/projects/mysh.png",
+    },
+    {
       name: "HourSpace – Office Hour Management System",
       description:
         "Built a live queuing system using Next.js and SQL, reducing crowding during office hours for 500+ students. Integrated UofT SAML authentication for 15K+ possible students, enabling automatic account creation. Cut Docker redeploy time with BuildKit from ~2 min to ~55s by caching multi-stage build dependencies.",
@@ -91,21 +113,6 @@ export const siteConfig = {
         "Prisma",
         "Docker",
       ],
-    },
-    {
-      name: "Mysh – Linux Shell",
-      description:
-        "Built a C/POSIX Unix shell with pipelines, signal handling, and background-process management. Implemented seven built-ins: echo, ls, cd, cat, wc, ps, and kill, mirroring core Unix workflows. Added TCP client/server commands supporting 50+ concurrent clients across five milestones covering files, pipelines, signals, and networking.",
-      skills: ["C", "Systems Programming", "POSIX"],
-      image: "/projects/mysh.png",
-    },
-    {
-      name: "AskEasy - In Class Live QA Tool",
-      description:
-        "Architected a real-time UofT Q&A platform in Next.js securing a Fall rollout supporting 500+ students. Streamlined real time events using WebSockets to minimize delay in room events in 50+ student rooms, achieving average latency of 40ms during load test. Implemented notifications and automatic question context with React Hooks for monitoring chats during lecture.",
-      skills: ["Next.js", "Typescript", "PostgreSQL", "Redis", "Docker"],
-      github: "https://github.com/gdgutm/ask_easy",
-      video: "https://github.com/user-attachments/assets/00b9afc0-10c0-4039-a3a9-907df75e1eed",
     },
     {
       name: "AMD Schola Godot Port",
