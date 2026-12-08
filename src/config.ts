@@ -76,8 +76,8 @@ export const siteConfig = {
     {
       name: "SciContext – RAG Agent",
       description:
-        "Built a RAG-powered query engine to help researchers parse scientific documents and research papers. Implemented hybrid search using pgvector and BM25, resulting in an 85% accuracy on a benchmark dataset. Used section aware chunking to preserve additional context between headers and chunks. Documents are chunked on markdown boundaries and indexed with meta data to better maintain semantic structure for better retrieval.",
-      skills: ["Python", "PostgreSQL", "AWS Bedrock"],
+        "Built a RAG-powered query engine to help researchers parse scientific documents and research papers. Implemented hybrid search using pgvector and BM25, resulting in an 85% accuracy on a benchmark dataset. Documents are chunked on markdown boundaries and indexed with meta data to better maintain semantic structure for better retrieval. Deployed app on Vercel, using AWS RDS for vector storage, S3 while ingesting, and Bedrock for generation.",
+      skills: ["Python", "PostgreSQL", "AWS Suite"],
     },
     {
       name: "AskEasy – In Class Live QA Tool",
